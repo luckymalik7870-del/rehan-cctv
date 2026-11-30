@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REHAN CCTV | Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="logo">REHAN CCTV</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="banner">
+<h1>PREMIUM <span class="gold">SERVICES</span></h1>
+<p>Complete Security Solutions For Your Business</p>
+</div>
+
+<section>
+<div class="grid">
+<div class="card">
+<h3>📹 CCTV Installation</h3>
+<p>Professional CCTV installation for homes, shops and offices.</p>
+</div>
+<div class="card">
+<h3>🔧 Repair & Maintenance</h3>
+<p>Reliable CCTV repair and maintenance.</p>
+</div>
+<div class="card">
+<h3>📱 Remote Monitoring</h3>
+<p>Monitor your property from anywhere.</p>
+</div>
+<div class="card">
+<h3>🛡️ Security Solutions</h3>
+<p>Complete security solutions for your property.</p>
+</div>
+</div>
+</section>
+
+<div class="banner">
+<h2>NEED SECURITY <span class="gold">SOLUTIONS?</span></h2>
+<br>
+<a href="contact.html" class="btn">CONTACT US</a>
+</div>
+
+<footer>© 2026. All Rights Reserved.</footer>
+<a class="wa" href="https://wa.me/917420942306">WhatsApp</a>
+</body>
+</html>

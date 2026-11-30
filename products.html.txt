@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REHAN CCTV | Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="logo">REHAN CCTV</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="banner">
+<h1>OUR <span class="gold">PRODUCTS</span></h1>
+<p>Explore Our Security Product Collection</p>
+</div>
+
+<section>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=500">
+<h3>HD CCTV Camera</h3>
+<p>High quality surveillance solutions.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500">
+<h3>IP Camera</h3>
+<p>Smart network security cameras.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8f?w=500">
+<h3>DVR / NVR</h3>
+<p>Advanced video recording systems.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=500">
+<h3>Wireless Camera</h3>
+<p>Modern wireless security solutions.</p>
+</div>
+</div>
+</section>
+
+<footer>© 2026. All Rights Reserved.</footer>
+<a class="wa" href="https://wa.me/917420942306">WhatsApp</a>
+</body>
+</html>
